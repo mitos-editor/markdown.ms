@@ -6,13 +6,13 @@ Run `:markdown.toc` to insert a linked outline above the current line. It uses s
 
 ## Install
 
-Check that `ms --health --summary` shows plugin API 0.3, then run
+Check that `ms --health --summary` shows plugin API 0.4, then run
 
 ```fish
 ms --install-plugin mitos-editor/markdown.ms
 ```
 
-If you still use API 0.2, pin [v0.1.0](https://github.com/mitos-editor/markdown.ms/releases/tag/v0.1.0) in your [Mitos config](https://github.com/mitos-editor/mitos/blob/main/book/src/plugins.md#keep-your-plugin-list-in-configtoml).
+If you still use API 0.3, pin [v0.3.0](https://github.com/mitos-editor/markdown.ms/releases/tag/v0.3.0) in your [Mitos config](https://github.com/mitos-editor/mitos/blob/main/book/src/plugins.md#keep-your-plugin-list-in-configtoml). If you still use API 0.2, pin [v0.1.0](https://github.com/mitos-editor/markdown.ms/releases/tag/v0.1.0).
 
 In an open editor, run `:plugin-reload markdown`.
 
