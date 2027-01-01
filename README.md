@@ -6,7 +6,7 @@ Run `:markdown.toc` to insert a linked outline above the current line. It uses s
 
 ## Install
 
-Check that `ms --health --summary` shows plugin API 0.3, then run
+Check that `ms --health --summary` shows plugin API 0.5, then run
 
 ```fish
 ms --install-plugin mitos-editor/markdown.ms

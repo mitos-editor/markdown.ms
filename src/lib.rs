@@ -128,7 +128,7 @@ fn setup(editor: &mut Plugin) {
             },
         )
         .language("markdown");
-    editor.text_object("markdown", 'h', |ctx| {
+    editor.language("markdown").text_object('h', |ctx| {
         let text = ctx.document().contents()?;
         let list = headings(&text);
         let end = text.chars().count() as u32;
